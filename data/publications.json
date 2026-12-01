@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T06:03:23.717721+00:00",
+  "last_updated": "2026-12-01T06:02:07.762385+00:00",
   "total_publications": 36,
   "orcid": "0000-0001-9199-7771",
   "publications": [
@@ -870,7 +870,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2019MNRAS.488.2493B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stz1853",
       "citation_count": 25,
-      "read_count": 131,
+      "read_count": 128,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -899,7 +899,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2019MNRAS.487.2070B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stz1416",
       "citation_count": 21,
-      "read_count": 141,
+      "read_count": 146,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
