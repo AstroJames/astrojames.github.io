@@ -6,7 +6,7 @@ authors:
 - Anne Noer Kolborg
 - Enrico Ramirez-Ruiz
 date: "2025-09-01"
-doi: "https://doi.org/10.48550/arXiv.2509.01653"
+doi: "10.3847/1538-4357/ae17b1"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""
@@ -36,7 +36,7 @@ featured: true
 links:
 - name: Custom Link
   url: https://arxiv.org/abs/2509.01653
-url_pdf: https://arxiv.org/abs/2509.01653
+url_pdf: https://arxiv.org/pdf/2509.01653
 url_code: ''
 url_dataset: ''
 url_poster: ''

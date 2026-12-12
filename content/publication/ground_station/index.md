@@ -11,7 +11,7 @@ authors:
 - John Cater
 - Mikhael Sayat
 date: "2022-11-01"
-doi: "https://doi.org/10.1364/JOCN.480805"
+doi: "10.1364/JOCN.480805"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""

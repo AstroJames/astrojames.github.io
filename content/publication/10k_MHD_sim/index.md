@@ -7,7 +7,7 @@ authors:
 - Salvatore Cielo
 - Amitava Bhattacharjee
 date: "2024-05-29"
-doi: "https://doi.org/10.48550/arXiv.2405.16626"
+doi: "10.48550/arXiv.2405.16626"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""

@@ -7,7 +7,7 @@ authors:
 - Mark R. Krumholz
 - Justin Kin Jun Hew
 date: "2025-01-31"
-doi: "10.48550/arXiv.2310.17036"
+doi: "10.1093/mnras/staf188"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""

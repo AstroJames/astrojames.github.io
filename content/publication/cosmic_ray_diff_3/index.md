@@ -10,7 +10,7 @@ authors:
 - Yohan Dubois
 - Joakim Rosdahl
 date: "2025-06-04"
-doi: "https://doi.org/10.48550/arXiv.2506.03768"
+doi: "10.3847/1538-4357/ae4edc"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""

@@ -8,7 +8,7 @@ authors:
 - Oliver Porth
 - Fabio Bacchini
 date: "2025-03-25"
-doi: "10.1038/s41550-025-02551-5"
+doi: "10.1103/8xf2-x2nq"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""

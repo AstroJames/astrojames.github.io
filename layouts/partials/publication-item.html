@@ -1,28 +1,39 @@
 <article class="publication-item" data-year="{{ .year }}" data-authorship="{{ .authorship_position }}" data-date="{{ .pubdate }}" data-topics="{{ delimit .topics "|" }}">
   <div class="publication-title-row">
-    <h2><a href="{{ .ads_url | default .preprint_url }}" target="_blank" rel="noopener">{{ .title }}</a></h2>
+    <h2><a href="{{ or .ads_url .doi_url .preprint_url .source_url }}" target="_blank" rel="noopener">{{ .title }}</a></h2>
     <span class="publication-year">{{ .year }}</span>
   </div>
-  <p class="publication-authors">{{ .authors_highlighted | safeHTML }}</p>
+  <p class="publication-authors">
+    {{- range $i, $name := split .authors "; " -}}
+      {{- if $i }}; {{ end -}}
+      {{- if hasPrefix $name "Beattie, J" }}<strong>{{ $name }}</strong>{{ else }}{{ $name }}{{ end -}}
+    {{- end -}}
+  </p>
   <div class="publication-details">
     <span class="publication-journal">{{ .journal }}</span>
-    <span class="publication-badge">{{ if eq .authorship_position "first" }}First author{{ else if eq .authorship_position "second" }}Second author{{ else }}Coauthor{{ end }}</span>
+    {{ if .authorship_position }}
+      <span class="publication-badge">{{ if .joint_first }}Joint first author{{ else if eq .authorship_position "first" }}First author{{ else if eq .authorship_position "second" }}Second author{{ else }}Coauthor{{ end }}</span>
+    {{ end }}
+    {{ if .corresponding }}<span class="publication-badge">Corresponding author</span>{{ end }}
     {{ if .is_refereed }}<span class="publication-badge">Refereed</span>{{ else if eq .journal "arXiv e-prints" }}<span class="publication-badge">Preprint</span>{{ end }}
     {{ with .publication_status }}<span class="publication-badge">{{ . }}</span>{{ end }}
-    {{ if gt .citation_count 0 }}<span>{{ .citation_count }} citations</span>{{ end }}
+    {{ with .citation_count }}<span>{{ . }} citation{{ if ne (int .) 1 }}s{{ end }}</span>{{ end }}
   </div>
   {{ with .topics }}<p class="publication-topics">{{ delimit . " · " }}</p>{{ end }}
   <nav class="publication-links" aria-label="Resources for {{ .title }}">
     {{ with .ads_url }}<a href="{{ . }}" target="_blank" rel="noopener">ADS</a>{{ end }}
     {{ with .doi_url }}<a href="{{ . }}" target="_blank" rel="noopener">DOI</a>{{ end }}
     {{ with .preprint_url }}<a href="{{ . }}" target="_blank" rel="noopener">Preprint</a>{{ end }}
+    {{ with .source_url }}<a href="{{ . }}" target="_blank" rel="noopener">Source</a>{{ end }}
     {{ with .code_url }}<a href="{{ . }}" target="_blank" rel="noopener">Code</a>{{ end }}
     {{ with .data_url }}<a href="{{ . }}" target="_blank" rel="noopener">Data</a>{{ end }}
+    {{ with .highlight_url }}<a href="{{ . }}">Science highlight</a>{{ end }}
+    {{ with .video_url }}<a href="{{ . }}">Movies</a>{{ end }}
   </nav>
-  {{ with .abstract }}
+  {{ if .abstract }}
     <details class="publication-abstract">
-      <summary>Abstract</summary>
-      <p>{{ partial "publication-abstract.html" . }}</p>
+      <summary>{{ if .summary_only }}Summary{{ else }}Abstract{{ end }}</summary>
+      <p>{{ partial "publication-abstract.html" .abstract }}</p>
     </details>
   {{ end }}
 </article>

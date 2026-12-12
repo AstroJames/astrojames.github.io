@@ -1,36 +1,56 @@
-# Navigation Links
-#   To link a homepage widget, specify the URL as a hash `#` followed by the filename of the
-  #     desired widget in your `content/home/` folder.
-  #   The weight parameter defines the order that the links will appear in.
-
+# The name in the header links home. The same groups appear in the mobile menu.
 main:
-  - name: Home
-    url: /
+  - name: About
+    identifier: about
     weight: 10
-  - name: Featured Science
-    url: /#featured
-    weight: 11
+  - name: Biography
+    parent: about
+    url: /#about
+    weight: 1
+  - name: Education
+    parent: about
+    url: /#education
+    weight: 2
   - name: News
+    parent: about
     url: /#news
-    weight: 13
+    weight: 3
   - name: Collaborators
+    parent: about
     url: /#collabs
-    weight: 14
-  - name: CV
-    url: /cv/
+    weight: 4
+  - name: Research
+    identifier: research
     weight: 20
+  - name: Research Questions
+    parent: research
+    url: /#research-questions
+    weight: 1
+  - name: Featured Science
+    parent: research
+    url: /#featured
+    weight: 2
   - name: Publications
-    url: publication/
-    weight: 15
-  - name: Talks
-    url: notes/
+    url: /publication/
+    weight: 30
+  - name: Visualisations
+    identifier: visualisations
     weight: 40
-  - name: Informal Meetings
-    url: /informal-meetings/
-    weight: 41
+  - name: Movies
+    parent: visualisations
+    url: /movies/
+    weight: 1
+  - name: Explore in 3D
+    parent: visualisations
+    url: /movies/#volume-viewer
+    weight: 2
+  - name: Data
+    parent: visualisations
+    url: https://www.cita.utoronto.ca/~jbeattie/
+    weight: 3
   - name: Teaching
     identifier: teaching
-    weight: 42
+    weight: 50
   - name: Lecture Notes
     parent: teaching
     url: /lecture-notes/
@@ -39,9 +59,21 @@ main:
     parent: teaching
     url: /outreach/riemann-lab/
     weight: 2
-  - name: Movies
-    url: movies/
-    weight: 45
-  - name: Data
-    url: https://www.cita.utoronto.ca/~jbeattie/
-    weight: 50
+  - name: Talks & Meetings
+    identifier: events
+    weight: 60
+  - name: Talks
+    parent: events
+    url: /notes/
+    weight: 1
+  - name: Informal Meetings
+    parent: events
+    url: /informal-meetings/
+    weight: 2
+  - name: Find a meeting time
+    parent: events
+    url: https://schedule.astro-beattie.com/
+    weight: 3
+  - name: CV
+    url: /cv/
+    weight: 70

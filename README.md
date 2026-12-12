@@ -134,22 +134,24 @@ Because the repo uses Hugo modules, avoid checking in `_vendor/` (already gitign
 The publication browser uses the automatically refreshed `data/publications.json`
 and renders all records in date order, including when JavaScript is unavailable.
 Search covers titles, authors, abstracts, and displayed topics; year, topic, and
-authorship filters can be combined. Run `node --test test/publications.test.mjs`
+authorship filters can be combined. The URL preserves the search and filter
+choices for sharing. On phones, Filters opens the extra controls. Run `node --test test/publications.test.mjs`
 to check search and ordering behavior.
 
 Keep verified preprint links and optional `code_url` / `data_url` links in
 `data/publication_resources.yaml`, keyed by the record's ADS bibcode. These
-editorial additions survive automated ADS refreshes. Broad topic rules are in
-`data/publication_topics.yaml` and apply to newly imported titles as well.
-Imported abstracts allow only attribute-free superscript, subscript, and emphasis
-markup; the rest is escaped.
+editorial additions survive automated ADS refreshes. Use an arXiv ID as the
+key for credits such as `joint_first` that should follow preprints into print.
+Broad topic rules are in `data/publication_topics.yaml`. Abstracts support
+attribute-free scientific formatting and a restricted set of native MathML
+elements. The site’s KaTeX renderer handles TeX after removing ADS wrappers.
 
-Papers missing from ADS can be added to `data/publication_fallbacks.yaml` using
-verified arXiv metadata. The publication list merges these at build time, so an
-ADS refresh cannot remove them. An ADS record with the same arXiv identifier or
-normalized title takes precedence, including journal records carrying the arXiv
-identifier. The importer retains ADS identifiers for this matching. Fallback
-entries link directly to arXiv and do not display an unverified ADS link.
+Add verified missing works to `data/publication_fallbacks.yaml` with an
+`arxiv_id`, `doi_url` or `source_url`. Hugo checks normalized titles, bibcodes,
+DOIs and arXiv identifiers. Refereed versions win over preprints, with ADS
+preferred within each category. Matching highlight pages supply links and
+summaries when ADS lacks an abstract. Keep the DOI field on the highlight
+page bare and point `url_pdf` to the matching arXiv PDF.
 
 Recent News shows three posts directly below the biography, with an archive link
 and no automatic rotation. Posts marked `news_pinned: true` appear first with a

@@ -7,13 +7,17 @@ if (nav) {
   const label = summary.querySelector('span');
   const list = overflow.querySelector('ul');
   const sections = [...row.querySelectorAll('.nav-section')];
-  const items = [...row.children].filter(item => item !== overflow);
+  const cv = row.querySelector('a[href="/cv/"]')?.closest('li');
+  const desktopItems = [...row.children].filter(item => item !== overflow);
   let pending = 0;
   let lastWidth = -1;
 
   function fitLinks() {
     pending = 0;
     const focused = document.activeElement;
+    // Keep the direct CV link within reach when all groups collapse.
+    const mobile = nav.clientWidth < 560;
+    const items = mobile && cv ? [cv, ...desktopItems.filter(item => item !== cv)] : desktopItems;
     items.forEach(item => row.insertBefore(item, overflow));
     overflow.hidden = false;
     label.textContent = 'More';
@@ -33,9 +37,10 @@ if (nav) {
         count++;
       }
     }
+    if (mobile) count = Math.min(count, cv ? 1 : 0);
     items.slice(count).forEach(item => list.appendChild(item));
     overflow.hidden = count === items.length;
-    label.textContent = count === 0 ? 'Menu' : 'More';
+    label.textContent = mobile || count === 0 ? 'Menu' : 'More';
     if (overflow.hidden) disclosure.open = false;
     if (focused && items.some(item => item.contains(focused))) {
       if (list.contains(focused)) disclosure.open = true;
@@ -56,6 +61,14 @@ if (nav) {
     if (!overflow.contains(event.target) || event.target.closest('a')) disclosure.open = false;
     sections.forEach(section => {
       if (!section.contains(event.target) || event.target.closest('a')) section.open = false;
+    });
+  });
+  sections.forEach(section => section.addEventListener('toggle', () => {
+    if (section.open) sections.forEach(other => { if (other !== section) other.open = false; });
+  }));
+  disclosure.addEventListener('toggle', () => {
+    if (!disclosure.open) sections.forEach(section => {
+      if (list.contains(section)) section.open = false;
     });
   });
   sections.forEach(section => section.addEventListener('keydown', event => {

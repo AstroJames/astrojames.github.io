@@ -1,4 +1,10 @@
-{{/* Escape imported text, then allow only attribute-free scientific formatting. */}}
-{{ $text := . | htmlUnescape | htmlEscape }}
+{{/* ADS mixes JATS, TeX and namespaced MathML. Keep text escaped and
+     reconstruct only known elements, never attributes from the feed. */}}
+{{ $text := . | htmlUnescape }}
+{{ $text = replaceRE `</?inline-formula>|</?tex-math[^>]*>` "" $text }}
+{{ $text = $text | htmlEscape }}
 {{ $text = replaceRE `(?i)&lt;(/?)(sup|sub|em|strong|i|b)&gt;` "<$1$2>" $text }}
+{{ $text = replaceRE `(?i)&lt;br\s*/?&gt;` " " $text }}
+{{ $text = replaceRE `&lt;(/?)mml:(math|mn|mi|mo|mrow|mtext|msub|msup|msubsup|mfrac|msqrt|mroot|mover|munder|munderover)&gt;` "<$1$2>" $text }}
+{{ $text = replaceRE `&lt;mml:mspace&gt;&lt;/mml:mspace&gt;` " " $text }}
 {{ return ($text | safeHTML) }}

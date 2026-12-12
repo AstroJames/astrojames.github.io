@@ -27,7 +27,11 @@ class PublicationFallbackTests(unittest.TestCase):
         (cls.site / "data").mkdir()
         (cls.site / "hugo.toml").write_text('baseURL = "https://example.org/"\n')
         shutil.copyfile(ROOT / "layouts/partials/publication-list.html", cls.site / "layouts/partials/publication-list.html")
-        (cls.site / "layouts/index.html").write_text('{{ partial "publication-list.html" site.Data.fixture | jsonify | safeHTML }}')
+        shutil.copyfile(ROOT / "layouts/partials/publication-abstract.html", cls.site / "layouts/partials/publication-abstract.html")
+        (cls.site / "layouts/index.html").write_text(
+            '{{ with site.Data.fixture.abstract }}{{ partial "publication-abstract.html" . }}'
+            '{{ else }}{{ partial "publication-list.html" site.Data.fixture | jsonify | safeHTML }}{{ end }}'
+        )
 
     @classmethod
     def tearDownClass(cls):
@@ -38,6 +42,22 @@ class PublicationFallbackTests(unittest.TestCase):
         (self.site / "data/fixture.json").write_text(json.dumps(fixture))
         subprocess.run([os.environ.get("HUGO_BIN", "hugo"), "--source", str(self.site), "--quiet"], check=True, capture_output=True)
         return json.loads((self.site / "public/index.html").read_text())
+
+    def test_abstract_converts_equations_and_keeps_untrusted_tags_escaped(self):
+        fixture = {"abstract": (
+            '<inline-formula><mml:math><mml:msup><mml:mi>x</mml:mi><mml:mn>2</mml:mn>'
+            '</mml:msup></mml:math></inline-formula> <tex-math id="TM1">$y$</tex-math>'
+            ' x<SUB>0</SUB> <img src="bad"> <mml:mi id="bad">bad</mml:mi>'
+        )}
+        (self.site / "data/fixture.json").write_text(json.dumps(fixture))
+        subprocess.run([os.environ.get("HUGO_BIN", "hugo"), "--source", str(self.site), "--quiet"],
+                       check=True, capture_output=True)
+        html = (self.site / "public/index.html").read_text()
+        self.assertIn("<math><msup><mi>x</mi><mn>2</mn></msup></math> $y$", html)
+        self.assertIn("x<sub>0</sub>", html.lower())
+        self.assertNotIn("<img", html)
+        self.assertNotIn("<mi id", html)
+        self.assertNotIn("<mml:mi", html)
 
     def test_missing_ads_record_remains_visible(self):
         self.assertEqual(self.render([]), [self.fallback])
@@ -64,6 +84,30 @@ class PublicationFallbackTests(unittest.TestCase):
     def test_no_fallbacks_preserves_ads_records(self):
         ads = [{"title": "Another paper", "pubdate": "2026-05-01"}]
         self.assertEqual(self.render(ads, []), ads)
+
+    def test_journal_replaces_duplicate_ads_preprint(self):
+        preprint = {"title": "Early title", "pubdate": "2025-01-01", "identifiers": ["arXiv:2501.01234"]}
+        paper = {"title": "Final title", "pubdate": "2026-05-01", "is_refereed": True,
+                 "identifiers": ["arXiv:2501.01234v2"]}
+        self.assertEqual(self.render([preprint, paper], []), [paper])
+        self.assertEqual(self.render([preprint], [paper]), [paper])
+
+    def test_current_records_include_merger_and_one_alignment_paper(self):
+        ads = json.loads((ROOT / "data/publications.json").read_text())["publications"]
+        manual = yaml.safe_load((ROOT / "data/publication_fallbacks.yaml").read_text())
+        works = self.render(ads, manual)
+        self.assertGreaterEqual(len(works), 44)
+        titles = [work["title"].lower() for work in works]
+        self.assertEqual(sum("merging compact objects" in title for title in titles), 1)
+        self.assertEqual(sum("local relaxation and scale" in title for title in titles), 1)
+
+    def test_failed_refresh_cannot_replace_feed_with_manual_records(self):
+        with patch.dict(os.environ, {"ADS_TOKEN": "test", "ORCID": "test"}), \
+             patch.object(importer, "fetch_ads_publications", return_value=[]), \
+             patch.object(importer, "fetch_manual_publications") as manual:
+            with self.assertRaises(RuntimeError):
+                importer.main()
+            manual.assert_not_called()
 
     def test_importer_requests_and_preserves_identifiers(self):
         response = Mock()

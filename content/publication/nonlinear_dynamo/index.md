@@ -1,13 +1,13 @@
 ---
-title: "The growth of magnetic energy during the nonlinear phase of the subsonic and supersonic small-scale dynamo"
+title: "Universal growth of magnetic energy during the nonlinear phase of subsonic and supersonic small-scale dynamos"
 authors:
 - Neco Kriel
-- admin
 - Mark R. Krumholz
-- Jennifer Schober
 - Patrick J. Armstrong
+- admin
+- Jennifer Schober
 date: "2025-09-15"
-doi: "10.48550/arXiv.2310.17036"
+doi: "10.1103/8qjf-8gg4"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""

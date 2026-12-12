@@ -7,7 +7,7 @@ authors:
   - Justin Kin Jun Hew
   - Amitava Bhattacharjee
 date: "2024-01-01"
-doi: "https://doi.org/10.48550/arXiv.2312.0398"
+doi: "10.1093/mnras/staf1318"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""
@@ -36,7 +36,7 @@ featured: true
 # links:
 # - name: ""
 #   url: ""
-url_pdf: https://arxiv.org/abs/2312.03984
+url_pdf: https://arxiv.org/pdf/2312.03984
 url_code:
 url_dataset: ''
 url_poster: ''

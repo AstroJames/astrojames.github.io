@@ -32,3 +32,90 @@
   citation_count: 0
   is_refereed: false
   publication_status: Accepted in Physical Review Research
+
+# Additional works in the November 2026 CV. Journal records take precedence
+# over arXiv versions. Missing citation counts are intentionally left unknown.
+- title: "The kinematic Kelvin–Helmholtz instability-driven dynamo: implications for merging compact objects"
+  authors: Beattie, James R.; Bhattacharjee, Amitava; Most, Elias R.; Ripperda, Bart; Philippov, Alexander; Klessen, Ralf S.; Cielo, Salvatore
+  authorship_position: first
+  journal: arXiv e-prints
+  year: '2026'
+  pubdate: '2026-11-04'
+  arxiv_id: '2611.05880'
+- title: Sparking Dynamic, Relativistic Magnetic Reconnection in a Twisted Flux Tube
+  authors: Grehan, Michael P.; Thompson, Christopher; Ripperda, Bart; Beattie, James R.
+  authorship_position: other
+  journal: arXiv e-prints
+  year: '2026'
+  pubdate: '2026-10-15'
+  arxiv_id: '2610.22653'
+- title: "From IFS Maps to 3D Structure I: Constraining Geometry in the Circumgalactic Medium"
+  authors: Chen, Mandy C.; Rauch, Michael; Qu, Zhijie; Rudie, Gwen C.; Chen, Hsiao-Wen; Beattie, James R.
+  authorship_position: other
+  journal: arXiv e-prints
+  year: '2026'
+  pubdate: '2026-09-17'
+  arxiv_id: '2609.20929'
+  summary_only: true
+  abstract: >-
+    How much can a projected map of glowing plasma tell us about the depth of the gas
+    around a galaxy? We use theory and simulations to relate the velocity differences
+    measured between bright clumps to the three-dimensional structure of the gas.
+- title: Numerical simulations of shock-driven, supersonic turbulence in colliding three-temperature laboratory plasmas
+  authors: Merlini, Stefano; Beattie, James R.; Valenzuela-Villaseca, Vicente
+  authorship_position: first
+  journal: The Astrophysical Journal
+  publication_status: Accepted
+  is_refereed: true
+  year: '2026'
+  pubdate: '2026-05-20'
+  arxiv_id: '2605.21672'
+- title: What is the Strouhal number of turbulence driven by supernovae?
+  authors: Beattie, James R.; Connor, Isabelle; Ramirez-Ruiz, Enrico
+  authorship_position: first
+  journal: arXiv e-prints
+  year: '2026'
+  pubdate: '2026-05-05'
+  arxiv_id: '2605.03768'
+- title: Conservation of magnetic-helicity fluctuations due to spatial decorrelation of fluxes in decaying MHD turbulence
+  authors: Hew, Justin Kin Jun; Hosking, David N.; Federrath, Christoph; Beattie, James R.; Kriel, Neco
+  authorship_position: other
+  journal: Journal of Plasma Physics
+  is_refereed: true
+  year: '2026'
+  pubdate: '2026-03-00'
+  bibcode: 2026JPlPh..92E..38H
+  doi_url: https://doi.org/10.1017/S0022377826101275
+  arxiv_id: '2511.09543'
+- title: Magnetized compressible turbulence with a fluctuation dynamo and Reynolds numbers over a million
+  authors: Beattie, James R.; Federrath, Christoph; Klessen, Ralf S.; Cielo, Salvatore; Bhattacharjee, Amitava
+  authorship_position: first
+  journal: arXiv e-prints
+  year: '2024'
+  pubdate: '2024-05-29'
+  arxiv_id: '2405.16626'
+- title: High Performance Computing in Science and Engineering – Garching/Munich 2024
+  authors: "Editors: P. Bastian, D. Kranzlmüller, H. Brüchle and G. Mathias"
+  journal: Leibniz-Rechenzentrum
+  publication_status: Edited volume
+  year: '2024'
+  pubdate: '2024-00-00'
+  source_url: https://www.lrz.de/hpcbooks/
+- title: Availability, outage, and capacity of spatially correlated, Australasian free-space optical networks
+  authors: Birch, Marcus; Beattie, James R.; Bennet, Francis; Rattenbury, Nicholas; Copeland, Michael; Travouillon, Tony; Ferguson, Kate; Cater, John; Sayat, Mikhael
+  authorship_position: second
+  journal: Journal of Optical Communications and Networking
+  is_refereed: true
+  year: '2023'
+  pubdate: '2023-07-00'
+  doi_url: https://doi.org/10.1364/JOCN.480805
+  arxiv_id: '2211.09248'
+- title: Automated sensory data alignment for environmental and epidermal change monitoring
+  authors: Milford, Michael; Firn, Jennifer; Beattie, James; Jacobson, Adam; Pepperell, Edward; Mason, Eugene; Kimlin, Michael; Dunbabin, Matthew
+  authorship_position: other
+  journal: Australasian Conference on Robotics and Automation
+  publication_status: Proceedings
+  is_refereed: true
+  year: '2014'
+  pubdate: '2014-12-00'
+  source_url: https://eprints.qut.edu.au/81684/

@@ -74,7 +74,7 @@
   #site-header .navbar-brand { font-size: 1.125rem; }
 }
 
-/* Native disclosures keep Teaching usable by touch and keyboard, including More. */
+/* Native disclosures keep menu groups usable by touch and keyboard, including More. */
 #site-header .nav-section { position: relative; }
 #site-header .nav-section > summary {
   display: flex; align-items: center; gap: .25rem; cursor: pointer;
@@ -93,7 +93,7 @@
 #site-header .nav-section-list { list-style: none; text-align: left; }
 #site-header .nav-section-entry { margin: 0; padding: 0; }
 #site-header .nav-section-link {
-  display: block; padding: .6rem .8rem; border-radius: 4px;
+  display: flex; align-items: center; min-height: 44px; padding: .6rem .8rem; border-radius: 4px;
   white-space: nowrap; font-size: .875rem; line-height: 1.4;
   font-weight: 500; text-align: left; color: var(--site-text); text-decoration: none;
 }
@@ -108,3 +108,9 @@
 #site-header .nav-section > summary:focus-visible,
 #site-header .nav-section-link:focus-visible { outline: 2px solid var(--site-accent); outline-offset: 2px; }
 #site-header .site-navigation:not(.navigation-ready) .nav-section[open] > .nav-section-list { position: static; }
+
+:is(#about, #education, #research-questions, #news, #featured, #collabs) {
+  scroll-margin-top: 6rem;
+}
+#site-header .nav-overflow-list .nav-section > summary { justify-content: space-between; }
+#site-header .nav-overflow-list .nav-section-link { color: var(--site-accent); }

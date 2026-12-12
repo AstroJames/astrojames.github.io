@@ -5,6 +5,7 @@
 2026ApJ..1001...99S:
   preprint_url: https://arxiv.org/abs/2506.03768
 2026PhRvE.113d5208K:
+  corresponding: true
   preprint_url: https://arxiv.org/abs/2509.09949
 2026ApJ...997...33C:
   preprint_url: https://arxiv.org/abs/2509.01653
@@ -48,3 +49,13 @@
   preprint_url: https://arxiv.org/abs/1905.04979
 2019arXiv190203381B:
   preprint_url: https://arxiv.org/abs/1902.03381
+2026PhRvL.137p5202B:
+  preprint_url: https://arxiv.org/abs/2504.15538
+
+# CV credits keyed by arXiv ID stay with the paper when its bibcode changes.
+'2211.09248':
+  joint_first: true
+'2502.08883':
+  joint_first: true
+'2605.21672':
+  joint_first: true

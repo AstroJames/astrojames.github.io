@@ -96,7 +96,7 @@
       </div>
       
       {{/* Research Questions Section */}}
-      <div class="research-questions-section">
+      <div id="research-questions" class="research-questions-section">
         <h3 class="research-questions-title">Research Questions</h3>
         <div class="research-questions-content">
           {{ with $author.Params.research_questions }}
@@ -110,7 +110,7 @@
     <div class="sidebar">
       {{/* Education */}}
       {{ with $author.Params.education }}
-        <div class="sidebar-section">
+        <div id="education" class="sidebar-section">
           <h3 class="sidebar-title">Education</h3>
           <div class="education-list">
             {{ range . }}

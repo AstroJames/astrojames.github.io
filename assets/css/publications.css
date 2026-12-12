@@ -5,6 +5,8 @@
 .publication-controls { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0 1rem; padding: 1.25rem; border: 1px solid var(--site-border); border-radius: 8px; background: var(--site-surface); align-items: end; }
 .publication-controls[hidden], .publication-item[hidden], .publication-empty[hidden], .publication-count[hidden] { display: none; }
 .publication-search { grid-column: span 3; }
+#publication-filters { display: contents; }
+.publication-toggle { display: none; }
 .publication-controls label { display: block; color: var(--site-text); font-size: .85rem; font-weight: 600; margin-bottom: .4rem; }
 .publication-controls input, .publication-controls select, .publication-controls button { width: 100%; min-width: 0; min-height: 44px; border: 1px solid var(--site-border-strong); border-radius: 5px; padding: .6rem .75rem; font: inherit; font-size: .9rem; color: var(--site-text); background: var(--site-bg); color-scheme: dark; }
 .publication-controls select { padding-right: 2rem; }
@@ -31,11 +33,18 @@
 .publication-empty { padding: 2rem; border: 1px solid var(--site-border); border-radius: 6px; color: var(--site-text); }
 @media (max-width: 767px) {
   .publication-container { padding: 0 1rem; }
-  .publication-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 1rem; }
-  .publication-search { grid-column: 1 / -1; }
+  .publication-controls { grid-template-columns: minmax(0, 1fr) auto; gap: .75rem; padding: 0; background: none; border: 0; }
+  .publication-search { grid-column: auto; }
+  .publication-controls input { font-size: 1rem; background: var(--site-surface); }
+  .publication-controls .publication-toggle { display: block; color: var(--site-accent); }
+  .publication-toggle::after { content: " ⌄"; }
+  .publication-toggle[aria-expanded=true]::after { content: " ⌃"; }
+  #publication-filters { grid-column: 1 / -1; display: grid; gap: .75rem; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .publication-toggle[aria-expanded=false] + #publication-filters { display: none; }
+  #publication-filters button { grid-column: 1 / -1; }
   .publication-item { padding: 1rem; }
 }
 @media (max-width: 420px) {
-  .publication-controls { grid-template-columns: minmax(0, 1fr); }
+  #publication-filters { grid-template-columns: minmax(0, 1fr); }
   .publication-title-row { flex-direction: column; gap: .3rem; }
 }

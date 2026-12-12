@@ -8,50 +8,58 @@
     {{ $years := slice }}
     {{ $topics := slice }}
     {{ $records := slice }}
+    {{ $highlights := newScratch }}
+    {{ range where site.RegularPages "Section" "publication" }}
+      {{ $highlights.Set (lower (printf "https://doi.org/%s" .Params.doi)) . }}
+      {{ if in .Params.url_pdf "arxiv.org/" }}{{ $highlights.Set (path.Base .Params.url_pdf) . }}{{ end }}
+    {{ end }}
     {{ range partial "publication-list.html" (dict "ads" .publications "fallbacks" site.Data.publication_fallbacks) }}
-      {{ $record := partial "publication-record.html" . }}
+      {{ $record := partial "publication-record.html" (dict "record" . "highlights" $highlights.Values) }}
       {{ $records = $records | append $record }}
       {{ $years = $years | append .year }}
       {{ range $record.topics }}{{ $topics = $topics | append . }}{{ end }}
     {{ end }}
-    <p class="publication-meta">{{ len $records }} publications · Updated {{ dateFormat "January 2, 2006" (time .last_updated) }} · <a href="https://ui.adsabs.harvard.edu/search/q=orcid%3A{{ .orcid }}&sort=date%20desc" target="_blank" rel="noopener">View on NASA ADS</a></p>
+    <p class="publication-meta">{{ len $records }} works · ADS updated {{ dateFormat "January 2, 2006" (time .last_updated) }} · <a href="https://ui.adsabs.harvard.edu/search/q=orcid%3A{{ .orcid }}&sort=date%20desc" target="_blank" rel="noopener">View on NASA ADS</a></p>
     <div data-publication-browser>
       <form class="publication-controls" hidden aria-label="Filter publications">
         <div class="publication-search">
           <label for="publication-search">Search publications</label>
           <input id="publication-search" name="query" type="search" placeholder="Title, author, or keyword" autocomplete="off" aria-controls="publication-results">
         </div>
-        <div>
-          <label for="publication-year">Year</label>
-          <select id="publication-year" name="year" aria-controls="publication-results">
-            <option value="">All years</option>
-            {{ range sort (uniq $years) "value" "desc" }}<option value="{{ . }}">{{ . }}</option>{{ end }}
-          </select>
+        <button type="button" class="publication-toggle" aria-expanded="false" aria-controls="publication-filters">Filters</button>
+        <div id="publication-filters">
+          <div>
+            <label for="publication-year">Year</label>
+            <select id="publication-year" name="year" aria-controls="publication-results">
+              <option value="">All years</option>
+              {{ range sort (uniq $years) "value" "desc" }}<option value="{{ . }}">{{ . }}</option>{{ end }}
+            </select>
+          </div>
+          <div>
+            <label for="publication-topic">Topic</label>
+            <select id="publication-topic" name="topic" aria-controls="publication-results">
+              <option value="">All topics</option>
+              {{ range sort (uniq $topics) }}<option value="{{ . }}">{{ . }}</option>{{ end }}
+            </select>
+          </div>
+          <div>
+            <label for="publication-authorship">Authorship</label>
+            <select id="publication-authorship" name="authorship" aria-controls="publication-results">
+              <option value="">All authorships</option>
+              <option value="first">First or joint first</option>
+              <option value="second">Second author</option>
+              <option value="other">Other coauthor</option>
+            </select>
+          </div>
+          <div>
+            <label for="publication-sort">Order</label>
+            <select id="publication-sort" name="sort" aria-controls="publication-results">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+            </select>
+          </div>
+          <button type="reset">Clear filters</button>
         </div>
-        <div>
-          <label for="publication-topic">Topic</label>
-          <select id="publication-topic" name="topic" aria-controls="publication-results">
-            <option value="">All topics</option>
-            {{ range sort (uniq $topics) }}<option value="{{ . }}">{{ . }}</option>{{ end }}
-          </select>
-        </div>
-        <div>
-          <label for="publication-authorship">Authorship</label>
-          <select id="publication-authorship" name="authorship" aria-controls="publication-results">
-            <option value="">All authorships</option>
-            <option value="first">First author</option>
-            <option value="second">Second author</option>
-            <option value="other">Other coauthor</option>
-          </select>
-        </div>
-        <div>
-          <label for="publication-sort">Order</label>
-          <select id="publication-sort" name="sort" aria-controls="publication-results">
-            <option value="newest">Newest first</option>
-            <option value="oldest">Oldest first</option>
-          </select>
-        </div>
-        <button type="reset">Clear filters</button>
       </form>
       <p class="publication-count" role="status" aria-live="polite" aria-atomic="true" hidden></p>
       <div id="publication-results">

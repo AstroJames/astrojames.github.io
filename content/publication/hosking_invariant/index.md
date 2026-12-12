@@ -7,7 +7,7 @@ authors:
 - admin
 - Neco Kriel
 date: "2025-11-01"
-doi: "10.48550/arXiv.2511.09543"
+doi: "10.1017/S0022377826101275"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""

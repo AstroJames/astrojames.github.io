@@ -1,7 +1,34 @@
 {{/* Editorial resources survive automatic ADS refreshes. */}}
-{{ $record := . }}
-{{ with index site.Data.publication_resources .bibcode }}
-  {{ $record = merge $record . }}
+{{ $record := .record }}
+{{ with $record.bibcode }}
+  {{ with index site.Data.publication_resources . }}
+    {{ $record = merge $record . }}
+  {{ end }}
+{{ end }}
+{{ $id := $record.arxiv_id }}
+{{ range $record.identifiers }}
+  {{ if hasPrefix . "arXiv:" }}{{ $id = replaceRE `^arXiv:|v[0-9]+$` "" . }}{{ end }}
+{{ end }}
+{{ with $id }}
+  {{ $record = merge $record (dict "preprint_url" (printf "https://arxiv.org/abs/%s" .)) }}
+{{ end }}
+{{ with $record.preprint_url }}
+  {{ $id = path.Base . }}
+{{ end }}
+{{ with $id }}
+  {{ with index site.Data.publication_resources . }}
+    {{ $record = merge $record . }}
+  {{ end }}
+{{ end }}
+{{ if $record.joint_first }}
+  {{ $record = merge $record (dict "authorship_position" "first") }}
+{{ end }}
+{{ $highlight := or (index .highlights ($id | default "")) (index .highlights (lower ($record.doi_url | default ""))) }}
+{{ with $highlight }}
+  {{ $record = merge $record (dict "highlight_url" .RelPermalink "video_url" .Params.url_video) }}
+  {{ if or (not $record.abstract) (findRE `<inline-formula>\s*</inline-formula>` $record.abstract) }}
+    {{ $record = merge $record (dict "abstract" .Params.abstract "summary_only" (not $record.abstract)) }}
+  {{ end }}
 {{ end }}
 {{ $topics := slice }}
 {{ range site.Data.publication_topics }}

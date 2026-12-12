@@ -6,7 +6,7 @@ authors:
 - Enrico Ramirez-Ruiz
 - Christoph Federrath
 date: "2025-01-20"
-doi: "https://doi.org/10.48550/arXiv.2501.09855"
+doi: "10.3847/1538-4357/ae07cd"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""
@@ -35,8 +35,8 @@ featured: true
 
 links:
 - name: Custom Link
-  url: https://arxiv.org/abs/2503.20013
-url_pdf: https://arxiv.org/pdf/2503.20013
+  url: https://arxiv.org/abs/2501.09855
+url_pdf: https://arxiv.org/pdf/2501.09855
 url_code: ''
 url_dataset: ''
 url_poster: ''

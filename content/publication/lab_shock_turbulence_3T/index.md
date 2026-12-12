@@ -16,7 +16,7 @@ publishDate: ""
 publication_types: ["article"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Submitted to ApJ"
+publication: "Accepted in ApJ"
 publication_short: ""
 
 abstract: >-

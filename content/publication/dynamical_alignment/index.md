@@ -5,7 +5,7 @@ authors:
 - Amitava Bhattacharjee
 date: "2026-09-15"
 lastmod: "2026-09-15"
-doi: "10.48550/arXiv.2504.15538"
+doi: "10.1103/zp1g-rkjc"
 publication_types: ["article-journal"]
 publication: "Physical Review Letters (accepted)"
 publication_short: "PRL (accepted)"

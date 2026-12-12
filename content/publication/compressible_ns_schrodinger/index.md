@@ -6,7 +6,7 @@ authors:
 - Khush Negandhi
 - Bart Ripperda
 date: "2026-04-29"
-doi: "10.48550/arXiv.2604.27088"
+doi: "10.1103/6gnr-vkx3"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""

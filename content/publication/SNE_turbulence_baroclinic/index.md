@@ -3,7 +3,7 @@ title: "Supernovae drive large-scale, incompressible turbulence through small-sc
 authors:
 - admin
 date: "2025-09-09"
-doi: "https://doi.org/10.48550/arXiv.2509.07354"
+doi: "10.3847/2041-8213/ae6eed"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""

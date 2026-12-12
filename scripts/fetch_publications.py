@@ -27,15 +27,14 @@ def fetch_ads_publications(token, orcid):
     }
     
     try:
-        response = requests.get(base_url, params=params, headers=headers)
+        response = requests.get(base_url, params=params, headers=headers, timeout=45)
         response.raise_for_status()
         
         data = response.json()
         return data.get('response', {}).get('docs', [])
         
     except requests.exceptions.RequestException as e:
-        print(f"Error fetching publications: {e}")
-        return []
+        raise RuntimeError("ADS ORCID request failed") from e
 
 def process_publication(pub):
     """Process a single publication record."""
@@ -111,7 +110,8 @@ def get_manual_publications():
     
     manual_bibcodes = [
         # Add bibcodes here for papers not yet linked to ORCID in ADS
-        "2025arXiv250415538B",  # Scale-dependent alignment in compressible MHD turbulence
+        "2026PhRvL.137p5202B",  # Published alignment paper
+        "2026JPlPh..92E..38H",  # Magnetic-helicity fluctuations
         "2025arXiv250320013G",  # Second paper to add
         "2025arXiv250603768S",  # Cosmic ray and plasma coupling for isothermal supersonic turbulence
         "2025arXiv250109855B",  # Fourth paper to add
@@ -143,15 +143,14 @@ def fetch_manual_publications(token, bibcodes):
     }
     
     try:
-        response = requests.get(base_url, params=params, headers=headers)
+        response = requests.get(base_url, params=params, headers=headers, timeout=45)
         response.raise_for_status()
         
         data = response.json()
         return data.get('response', {}).get('docs', [])
         
     except requests.exceptions.RequestException as e:
-        print(f"Error fetching manual publications: {e}")
-        return []
+        raise RuntimeError("ADS supplemental request failed") from e
 
 def main():
     """Main function to fetch and save publications."""
@@ -172,6 +171,8 @@ def main():
     
     # Fetch ORCID-linked publications
     orcid_publications = fetch_ads_publications(token, orcid)
+    if not orcid_publications:
+        raise RuntimeError("Empty ORCID response, keeping the previous publication list")
     print(f"Found {len(orcid_publications)} ORCID-linked publications")
     
     # Fetch manual publications

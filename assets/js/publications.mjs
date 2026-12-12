@@ -18,6 +18,10 @@ export function comparePublications(a, b, order = 'newest') {
 
 export function initPublications(root) {
   const form = root.querySelector('form');
+  const toggle = form.querySelector('.publication-toggle');
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', toggle.getAttribute('aria-expanded') !== 'true');
+  });
   const results = root.querySelector('#publication-results');
   const count = root.querySelector('.publication-count');
   const empty = root.querySelector('.publication-empty');
@@ -30,24 +34,48 @@ export function initPublications(root) {
     search: normalize(element.textContent),
   }));
 
+  const url = new URL(location.href);
+  for (const field of form.elements) {
+    if (!field.name || !url.searchParams.has(field.name)) continue;
+    const value = url.searchParams.get(field.name);
+    if (!field.options || [...field.options].some(option => option.value === value)) field.value = value;
+  }
+
+  let currentOrder;
   function update() {
     const filters = Object.fromEntries(new FormData(form));
+    let active = 0;
+    for (const [key, value] of Object.entries(filters)) {
+      if (!value || (key === 'sort' && value === 'newest')) {
+        url.searchParams.delete(key);
+      } else {
+        url.searchParams.set(key, value);
+        if (key !== 'query') active++;
+      }
+    }
+    toggle.textContent = active ? 'Filters (' + active + ')' : 'Filters';
+    url.hash = location.hash;
+    if (url.href !== location.href) history.replaceState(history.state, '', url);
+    // Moving results on search blur can cancel the click that opened an abstract.
+    if (filters.sort !== currentOrder) {
+      currentOrder = filters.sort;
+      records.sort((a, b) => comparePublications(a, b, currentOrder));
+      results.append(...records.map(record => record.element));
+    }
     let visible = 0;
-    const fragment = document.createDocumentFragment();
-    for (const record of [...records].sort((a, b) => comparePublications(a, b, filters.sort))) {
+    for (const record of records) {
       record.element.hidden = !matchesPublication(record, filters);
       if (!record.element.hidden) visible++;
-      fragment.append(record.element);
     }
-    results.append(fragment);
-    count.textContent = 'Showing ' + visible + ' of ' + records.length + ' publications';
+    count.textContent = 'Showing ' + visible + ' of ' + records.length + ' works';
     empty.hidden = visible !== 0;
   }
 
   form.addEventListener('submit', event => event.preventDefault());
   form.addEventListener('input', update);
   form.addEventListener('change', update);
-  form.addEventListener('reset', () => queueMicrotask(update));
+  // Native reset restores field values after the reset event is dispatched.
+  form.addEventListener('reset', () => setTimeout(update, 0));
   form.hidden = false;
   count.hidden = false;
   update();

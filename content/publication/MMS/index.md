@@ -5,7 +5,7 @@ authors:
 - admin
 - Amitava Bhattacharjee
 date: "2025-03-13"
-doi: "10.48550/arXiv.2504.15538"
+doi: "10.3847/2041-8213/adbe3b"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""
@@ -19,7 +19,7 @@ publication_types: ["article"]
 publication: ""
 publication_short: ""
 
-abstract: Understanding the nature of compressible fluctuations in a broad range of turbulent plasmas, from the intracluster medium to the solar wind, has been an active field of research in the past decades. Theoretical frameworks for weakly compressible magnetohydrodynamical turbulence in an inhomogeneous background magnetic field predict a linear scaling of the normalized mass density fluctuation (δρ/ρ0), as a function of the turbulent Mach number ( ), . However, so far, the scaling relation has been tested only using moderate to low plasma beta (β ≲ 1) solar wind observational data, where the compressibility is weak δρ/ρ0 ∼ 0.1. Here, we combine NASA's Magnetospheric Multiscale Mission data in Earth's magnetosheath, where β ∼ 10 is high, and β ∼ 1/8 highly compressible magnetohydrodynamic turbulence simulations at unprecedented resolutions. Both show that holds across a broad range of δρ/ρ0, , and β, demonstrating that is a robust compressible turbulence relation, going beyond the asymptotics of the weakly compressible theory. We discuss the findings in the context of understanding the nature of strongly compressible turbulent fluctuations and the driving parameter in astrophysical and space plasmas.
+abstract: Understanding the nature of compressible fluctuations in a broad range of turbulent plasmas, from the intracluster medium to the solar wind, has been an active field of research in the past decades. Theoretical frameworks for weakly compressible magnetohydrodynamical turbulence in an inhomogeneous background magnetic field predict a linear scaling of the normalized mass density fluctuation (δρ/ρ₀), as a function of the turbulent Mach number (ℳₜ), δρ/ρ₀ ∝ ℳₜ. However, so far, the scaling relation has been tested only using moderate to low plasma beta (β ≲ 1) solar wind observational data, where the compressibility is weak δρ/ρ₀ ∼ 0.1. Here, we combine NASA's Magnetospheric Multiscale Mission data in Earth's magnetosheath, where β ∼ 10 is high, and β ∼ 1/8 highly compressible magnetohydrodynamic turbulence simulations at unprecedented resolutions. Both show that δρ/ρ₀ ∝ ℳₜ holds across a broad range of δρ/ρ₀, ℳₜ, and β, demonstrating that δρ/ρ₀ ∝ ℳₜ is a robust compressible turbulence relation, going beyond the asymptotics of the weakly compressible theory. We discuss the findings in the context of understanding the nature of strongly compressible turbulent fluctuations and the driving parameter in astrophysical and space plasmas.
 
 # Summary. An optional shortened abstract.
 summary: "We compare in situ space observations of Earth's magnetosheath with high resolution data showing that the density fluctuations follow a linear relation with Mach number in both."
@@ -33,8 +33,8 @@ featured: true
 
 links:
 - name: Custom Link
-  url: https://arxiv.org/abs/2504.15538
-url_pdf: https://arxiv.org/pdf/2504.15538
+  url: https://arxiv.org/abs/2502.08883
+url_pdf: https://arxiv.org/pdf/2502.08883
 url_code: ''
 url_dataset: ''
 url_poster: ''

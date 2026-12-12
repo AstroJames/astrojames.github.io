@@ -1,16 +1,24 @@
-{{/* Keep manually verified papers visible while preferring an eventual ADS record. */}}
-{{ $records := .ads | default slice }}
-{{ range .fallbacks }}
-  {{ $fallback := . }}
-  {{ $fallbackTitle := replaceRE `[^\p{L}\p{N}]` "" (lower (.title | htmlUnescape)) }}
-  {{ $found := false }}
-  {{ range $records }}
-    {{ $title := replaceRE `[^\p{L}\p{N}]` "" (lower (.title | htmlUnescape)) }}
-    {{ $identifiers := printf "%s %s %s %s" (.bibcode | default "") (.doi_url | default "") (.arxiv_id | default "") (delimit (.identifiers | default slice) " ") }}
-    {{ if or (eq $title $fallbackTitle) (and $fallback.arxiv_id (in $identifiers $fallback.arxiv_id)) }}
-      {{ $found = true }}
+{{/* Prefer journal metadata, then ADS within the same publication status.
+     Keep every known alias so later imports can match a changed title. */}}
+{{ $records := slice }}
+{{ $seen := newScratch }}
+{{ $candidates := ( .ads | default slice ) | append (.fallbacks | default slice) }}
+{{ range slice true false }}
+  {{ $refereed := . }}
+  {{ range $candidates }}
+    {{ if eq (.is_refereed | default false) $refereed }}
+      {{ $aliases := slice (replaceRE `[^\p{L}\p{N}]` "" (lower (.title | htmlUnescape))) }}
+      {{ with .bibcode }}{{ $aliases = $aliases | append . }}{{ end }}
+      {{ with .doi_url }}{{ $aliases = $aliases | append (lower .) }}{{ end }}
+      {{ $ids := printf "%s %s %s %s" (.doi_url | default "") (.arxiv_id | default "") (.preprint_url | default "") (delimit (.identifiers | default slice) " ") }}
+      {{ range findRE `\b[0-9]{4}\.[0-9]{4,5}(v[0-9]+)?\b` $ids }}
+        {{ $aliases = $aliases | append (replaceRE `v[0-9]+$` "" .) }}
+      {{ end }}
+      {{ $duplicate := false }}
+      {{ range $aliases }}{{ if $seen.Get . }}{{ $duplicate = true }}{{ end }}{{ end }}
+      {{ if not $duplicate }}{{ $records = $records | append . }}{{ end }}
+      {{ range $aliases }}{{ $seen.Set . true }}{{ end }}
     {{ end }}
   {{ end }}
-  {{ if not $found }}{{ $records = $records | append $fallback }}{{ end }}
 {{ end }}
 {{ return (sort $records "pubdate" "desc") }}
