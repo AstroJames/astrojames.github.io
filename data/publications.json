@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T06:01:51.211895+00:00",
-  "total_publications": 35,
+  "last_updated": "2026-12-13T06:01:57.654624+00:00",
+  "total_publications": 36,
   "orcid": "0000-0001-9199-7771",
   "publications": [
     {
@@ -46,7 +46,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2026PhRvR...8c3383B/abstract",
       "doi_url": "https://doi.org/10.1103/6gnr-vkx3",
       "citation_count": 1,
-      "read_count": 429,
+      "read_count": 430,
       "is_refereed": true,
       "arxiv_class": [
         "physics.flu-dyn",
@@ -276,7 +276,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2025PhRvD.112f3046G/abstract",
       "doi_url": "https://doi.org/10.1103/8xf2-x2nq",
       "citation_count": 17,
-      "read_count": 277,
+      "read_count": 278,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.HE"
@@ -304,7 +304,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2025NatAs...9.1195B/abstract",
       "doi_url": "https://doi.org/10.1038/s41550-025-02551-5",
       "citation_count": 40,
-      "read_count": 369,
+      "read_count": 370,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -365,7 +365,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.537.2602K/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/staf188",
       "citation_count": 27,
-      "read_count": 357,
+      "read_count": 359,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -453,7 +453,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2022MNRAS.517.5003B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stac3005",
       "citation_count": 34,
-      "read_count": 199,
+      "read_count": 203,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -483,34 +483,6 @@
       "is_refereed": false,
       "arxiv_class": [
         "eess.SP"
-      ]
-    },
-    {
-      "title": "Ion alfvén velocity fluctuations and implications for the diffusion of streaming cosmic rays",
-      "authors": "Beattie, James R.; Krumholz, Mark R.; Federrath, Christoph; Sampson, Matt L.; Crocker, Roland M.",
-      "authors_highlighted": "<strong>Beattie, James</strong> R.; Krumholz, Mark R.; Federrath, Christoph; Sampson, Matt L.; Crocker, Roland M.",
-      "authorship_position": "first",
-      "beattie_position": 1,
-      "journal": "Frontiers in Astronomy and Space Sciences",
-      "year": "2022",
-      "pubdate": "2022-10-00",
-      "abstract": "The interstellar medium (ISM) of star-forming galaxies is magnetized and turbulent. Cosmic rays (CRs) propagate through it, and those with energies from ∼ GeV ‒ TeV are likely subject to the streaming instability, whereby the wave damping processes balances excitation of resonant ionic Alfvén waves by the CRs, reaching an equilibrium in which the propagation speed of the CRs is very close to the local ion Alfvén velocity. The transport of streaming CRs is therefore sensitive to ionic Alfvén velocity fluctuations. In this paper we systematically study these fluctuations using a large ensemble of compressible MHD turbulence simulations. We show that for sub-Alfvénic turbulence, as applies for a strongly magnetized ISM, the ionic Alfvén velocity probability density function (PDF) is determined solely by the density fluctuations from shocked gas forming parallel to the magnetic field, and we develop analytical models for the ionic Alfvén velocity PDF up to second moments. For super-Alfvénic turbulence, magnetic and density fluctuations are correlated in complex ways, and these correlations as well as contributions from the magnetic fluctuations sets the ionic Alfvén velocity PDF. We discuss the implications of these findings for underlying \"macroscopic\" diffusion mechanisms in CRs undergoing the streaming instability, including modeling the macroscopic diffusion coefficient for the parallel transport in sub-Alfvénic plasmas. We also describe how, for highly-magnetized turbulent gas, the gas density PDF, and hence column density PDF, can be used to access information about ionic Alfvén velocity structure from observations of the magnetized ISM.",
-      "bibcode": "2022FrASS...9.0900B",
-      "identifiers": [
-        "10.48550/arXiv.2203.13952",
-        "10.3389/fspas.2022.900900",
-        "arXiv:2203.13952",
-        "2022FrASS...9.0900B",
-        "2022arXiv220313952B"
-      ],
-      "ads_url": "https://ui.adsabs.harvard.edu/abs/2022FrASS...9.0900B/abstract",
-      "doi_url": "https://doi.org/10.3389/fspas.2022.900900",
-      "citation_count": 21,
-      "read_count": 196,
-      "is_refereed": true,
-      "arxiv_class": [
-        "astro-ph.GA",
-        "physics.flu-dyn"
       ]
     },
     {
@@ -564,10 +536,38 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2022A&A...666A.165S/abstract",
       "doi_url": "https://doi.org/10.1051/0004-6361/202039610",
       "citation_count": 63,
-      "read_count": 227,
+      "read_count": 229,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
+      ]
+    },
+    {
+      "title": "Ion alfvén velocity fluctuations and implications for the diffusion of streaming cosmic rays",
+      "authors": "Beattie, James R.; Krumholz, Mark R.; Federrath, Christoph; Sampson, Matt L.; Crocker, Roland M.",
+      "authors_highlighted": "<strong>Beattie, James</strong> R.; Krumholz, Mark R.; Federrath, Christoph; Sampson, Matt L.; Crocker, Roland M.",
+      "authorship_position": "first",
+      "beattie_position": 1,
+      "journal": "Frontiers in Astronomy and Space Sciences",
+      "year": "2022",
+      "pubdate": "2022-10-00",
+      "abstract": "The interstellar medium (ISM) of star-forming galaxies is magnetized and turbulent. Cosmic rays (CRs) propagate through it, and those with energies from ∼ GeV ‒ TeV are likely subject to the streaming instability, whereby the wave damping processes balances excitation of resonant ionic Alfvén waves by the CRs, reaching an equilibrium in which the propagation speed of the CRs is very close to the local ion Alfvén velocity. The transport of streaming CRs is therefore sensitive to ionic Alfvén velocity fluctuations. In this paper we systematically study these fluctuations using a large ensemble of compressible MHD turbulence simulations. We show that for sub-Alfvénic turbulence, as applies for a strongly magnetized ISM, the ionic Alfvén velocity probability density function (PDF) is determined solely by the density fluctuations from shocked gas forming parallel to the magnetic field, and we develop analytical models for the ionic Alfvén velocity PDF up to second moments. For super-Alfvénic turbulence, magnetic and density fluctuations are correlated in complex ways, and these correlations as well as contributions from the magnetic fluctuations sets the ionic Alfvén velocity PDF. We discuss the implications of these findings for underlying \"macroscopic\" diffusion mechanisms in CRs undergoing the streaming instability, including modeling the macroscopic diffusion coefficient for the parallel transport in sub-Alfvénic plasmas. We also describe how, for highly-magnetized turbulent gas, the gas density PDF, and hence column density PDF, can be used to access information about ionic Alfvén velocity structure from observations of the magnetized ISM.",
+      "bibcode": "2022FrASS...9.0900B",
+      "identifiers": [
+        "10.48550/arXiv.2203.13952",
+        "10.3389/fspas.2022.900900",
+        "arXiv:2203.13952",
+        "2022FrASS...9.0900B",
+        "2022arXiv220313952B"
+      ],
+      "ads_url": "https://ui.adsabs.harvard.edu/abs/2022FrASS...9.0900B/abstract",
+      "doi_url": "https://doi.org/10.3389/fspas.2022.900900",
+      "citation_count": 21,
+      "read_count": 202,
+      "is_refereed": true,
+      "arxiv_class": [
+        "astro-ph.GA",
+        "physics.flu-dyn"
       ]
     },
     {
@@ -759,7 +759,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2021NatAs...5..365F/abstract",
       "doi_url": "https://doi.org/10.1038/s41550-020-01282-z",
       "citation_count": 176,
-      "read_count": 213,
+      "read_count": 214,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -790,7 +790,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2020MNRAS.498.1593B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/staa2257",
       "citation_count": 42,
-      "read_count": 196,
+      "read_count": 195,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -825,6 +825,28 @@
       "arxiv_class": [
         "astro-ph.GA"
       ]
+    },
+    {
+      "title": "Determining the efficacy of camera traps, live capture traps, and detection dogs for locating cryptic small mammal species",
+      "authors": "Thomas, Morgan L.; Baker, Lynn; Beattie, James R.; Baker, Andrew M.",
+      "authors_highlighted": "Thomas, Morgan L.; Baker, Lynn; <strong>Beattie, James</strong> R.; Baker, Andrew M.",
+      "authorship_position": "other",
+      "beattie_position": 3,
+      "journal": "Ecology and Evolution",
+      "year": "2020",
+      "pubdate": "2020-01-00",
+      "abstract": "Metal box (e.g., Elliott, Sherman) traps and remote cameras are two of the most commonly employed methods presently used to survey terrestrial mammals. However, their relative efficacy at accurately detecting cryptic small mammals has not been adequately assessed. The present study therefore compared the effectiveness of metal box (Elliott) traps and vertically oriented, close range, white flash camera traps in detecting small mammals occurring in the Scenic Rim of eastern Australia. We also conducted a preliminary survey to determine effectiveness of a conservation detection dog (CDD) for identifying presence of a threatened carnivorous marsupial, Antechinus arktos, in present-day and historical locations, using camera traps to corroborate detections. 200 Elliott traps and 20 white flash camera traps were set for four deployments per method, across a site where the target small mammals, including A. arktos, are known to occur. Camera traps produced higher detection probabilities than Elliott traps for all four species. Thus, vertically mounted white flash cameras were preferable for detecting the presence of cryptic small mammals in our survey. The CDD, which had been trained to detect A. arktos scat, indicated in total 31 times when deployed in the field survey area, with subsequent camera trap deployments specifically corroborating A. arktos presence at 100% (3) indication locations. Importantly, the dog indicated twice within Border Ranges National Park, where historical (1980s─1990s) specimen-based records indicate the species was present, but extensive Elliott and camera trapping over the last 5─10 years have resulted in zero A. arktos captures. Camera traps subsequently corroborated A. arktos presence at these sites. This demonstrates that detection dogs can be a highly effective means of locating threatened, cryptic species, especially when traditional methods are unable to detect low-density mammal populations.",
+      "bibcode": "2020EcoEv..10.1054T",
+      "identifiers": [
+        "2020EcoEv..10.1054T",
+        "10.1002/ece3.5972"
+      ],
+      "ads_url": "https://ui.adsabs.harvard.edu/abs/2020EcoEv..10.1054T/abstract",
+      "doi_url": "https://doi.org/10.1002/ece3.5972",
+      "citation_count": 26,
+      "read_count": 0,
+      "is_refereed": true,
+      "arxiv_class": []
     },
     {
       "title": "The relation between the turbulent Mach number and observed fractal dimensions of turbulent clouds",
@@ -902,7 +924,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2019arXiv190203381B/abstract",
       "doi_url": "https://doi.org/10.48550/arXiv.1902.03381",
       "citation_count": 6,
-      "read_count": 403,
+      "read_count": 408,
       "is_refereed": false,
       "arxiv_class": [
         "physics.pop-ph",
@@ -974,7 +996,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2026JPlPh..92E..38H/abstract",
       "doi_url": "https://doi.org/10.1017/S0022377826101275",
       "citation_count": 1,
-      "read_count": 267,
+      "read_count": 268,
       "is_refereed": true,
       "arxiv_class": [
         "physics.flu-dyn",
