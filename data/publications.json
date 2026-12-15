@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T06:03:36.262968+00:00",
+  "last_updated": "2026-12-15T06:03:36.220209+00:00",
   "total_publications": 36,
   "orcid": "0000-0001-9199-7771",
   "publications": [
@@ -701,7 +701,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2021A&A...656A.118S/abstract",
       "doi_url": "https://doi.org/10.1051/0004-6361/202142045",
       "citation_count": 63,
-      "read_count": 140,
+      "read_count": 137,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
@@ -729,7 +729,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2021MNRAS.504.4354B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stab1037",
       "citation_count": 31,
-      "read_count": 184,
+      "read_count": 202,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -790,7 +790,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2020MNRAS.498.1593B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/staa2257",
       "citation_count": 42,
-      "read_count": 196,
+      "read_count": 218,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -820,7 +820,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2020MNRAS.492..668B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stz3377",
       "citation_count": 32,
-      "read_count": 96,
+      "read_count": 109,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
@@ -870,7 +870,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2019MNRAS.488.2493B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stz1853",
       "citation_count": 25,
-      "read_count": 131,
+      "read_count": 138,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -899,7 +899,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2019MNRAS.487.2070B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stz1416",
       "citation_count": 21,
-      "read_count": 153,
+      "read_count": 157,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
