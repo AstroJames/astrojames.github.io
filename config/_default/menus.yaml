@@ -44,10 +44,6 @@ main:
     parent: visualisations
     url: /movies/#volume-viewer
     weight: 2
-  - name: Data
-    parent: visualisations
-    url: https://www.cita.utoronto.ca/~jbeattie/
-    weight: 3
   - name: Teaching
     identifier: teaching
     weight: 50
