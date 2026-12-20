@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T06:01:54.480004+00:00",
+  "last_updated": "2026-12-20T06:01:43.288780+00:00",
   "total_publications": 36,
   "orcid": "0000-0001-9199-7771",
   "publications": [
@@ -46,7 +46,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2026PhRvR...8c3383B/abstract",
       "doi_url": "https://doi.org/10.1103/6gnr-vkx3",
       "citation_count": 1,
-      "read_count": 422,
+      "read_count": 427,
       "is_refereed": true,
       "arxiv_class": [
         "physics.flu-dyn",
@@ -75,7 +75,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2026A&A...713A...7S/abstract",
       "doi_url": "https://doi.org/10.1051/0004-6361/202558554",
       "citation_count": 2,
-      "read_count": 291,
+      "read_count": 304,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.SR",
@@ -104,7 +104,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1004L...9B/abstract",
       "doi_url": "https://doi.org/10.3847/2041-8213/ae6eed",
       "citation_count": 7,
-      "read_count": 360,
+      "read_count": 363,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -190,7 +190,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2026ApJ...997...33C/abstract",
       "doi_url": "https://doi.org/10.3847/1538-4357/ae17b1",
       "citation_count": 8,
-      "read_count": 312,
+      "read_count": 311,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -247,7 +247,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.542.2669B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/staf1318",
       "citation_count": 19,
-      "read_count": 316,
+      "read_count": 321,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -304,7 +304,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2025NatAs...9.1195B/abstract",
       "doi_url": "https://doi.org/10.1038/s41550-025-02551-5",
       "citation_count": 41,
-      "read_count": 377,
+      "read_count": 378,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -334,7 +334,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2025ApJ...982L..45B/abstract",
       "doi_url": "https://doi.org/10.3847/2041-8213/adbe3b",
       "citation_count": 7,
-      "read_count": 242,
+      "read_count": 243,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.SR",
@@ -396,7 +396,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.3201B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stad1863",
       "citation_count": 21,
-      "read_count": 187,
+      "read_count": 189,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
@@ -424,7 +424,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2023MNRAS.519.1503S/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stac3207",
       "citation_count": 42,
-      "read_count": 227,
+      "read_count": 226,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -453,7 +453,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2022MNRAS.517.5003B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stac3005",
       "citation_count": 34,
-      "read_count": 210,
+      "read_count": 212,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -564,7 +564,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2022A&A...666A.165S/abstract",
       "doi_url": "https://doi.org/10.1051/0004-6361/202039610",
       "citation_count": 63,
-      "read_count": 243,
+      "read_count": 242,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
@@ -673,7 +673,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.2180S/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stab3048",
       "citation_count": 31,
-      "read_count": 726,
+      "read_count": 725,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -729,7 +729,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2021MNRAS.504.4354B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stab1037",
       "citation_count": 31,
-      "read_count": 201,
+      "read_count": 202,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -820,7 +820,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2020MNRAS.492..668B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stz3377",
       "citation_count": 32,
-      "read_count": 109,
+      "read_count": 142,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
@@ -870,7 +870,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2019MNRAS.488.2493B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stz1853",
       "citation_count": 25,
-      "read_count": 138,
+      "read_count": 137,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -899,7 +899,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2019MNRAS.487.2070B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stz1416",
       "citation_count": 21,
-      "read_count": 156,
+      "read_count": 157,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
@@ -924,7 +924,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2019arXiv190203381B/abstract",
       "doi_url": "https://doi.org/10.48550/arXiv.1902.03381",
       "citation_count": 6,
-      "read_count": 416,
+      "read_count": 418,
       "is_refereed": false,
       "arxiv_class": [
         "physics.pop-ph",
@@ -996,7 +996,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2026JPlPh..92E..38H/abstract",
       "doi_url": "https://doi.org/10.1017/S0022377826101275",
       "citation_count": 1,
-      "read_count": 294,
+      "read_count": 295,
       "is_refereed": true,
       "arxiv_class": [
         "physics.flu-dyn",
