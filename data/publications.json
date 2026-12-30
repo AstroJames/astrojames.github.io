@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T06:02:49.908039+00:00",
+  "last_updated": "2026-12-30T06:02:39.276696+00:00",
   "total_publications": 36,
   "orcid": "0000-0001-9199-7771",
   "publications": [
@@ -46,7 +46,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2026PhRvR...8c3383B/abstract",
       "doi_url": "https://doi.org/10.1103/6gnr-vkx3",
       "citation_count": 1,
-      "read_count": 0,
+      "read_count": 403,
       "is_refereed": true,
       "arxiv_class": [
         "physics.flu-dyn",
@@ -75,7 +75,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2026A&A...713A...7S/abstract",
       "doi_url": "https://doi.org/10.1051/0004-6361/202558554",
       "citation_count": 2,
-      "read_count": 0,
+      "read_count": 313,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.SR",
@@ -104,41 +104,13 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1004L...9B/abstract",
       "doi_url": "https://doi.org/10.3847/2041-8213/ae6eed",
       "citation_count": 7,
-      "read_count": 0,
+      "read_count": 338,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
         "astro-ph.HE",
         "astro-ph.SR",
         "physics.flu-dyn"
-      ]
-    },
-    {
-      "title": "Universal growth of magnetic energy during the nonlinear phase of subsonic and supersonic small-scale dynamos",
-      "authors": "Kriel, Neco; Krumholz, Mark R.; Armstrong, Patrick J.; Beattie, James R.; Schober, Jennifer",
-      "authors_highlighted": "Kriel, Neco; Krumholz, Mark R.; Armstrong, Patrick J.; <strong>Beattie, James</strong> R.; Schober, Jennifer",
-      "authorship_position": "other",
-      "beattie_position": 4,
-      "journal": "Physical Review E",
-      "year": "2026",
-      "pubdate": "2026-04-00",
-      "abstract": "Small-scale dynamos (SSDs) amplify magnetic fields in turbulent plasmas. Theory predicts nonlinear magnetic energy growth <inline-formula><mml:math><mml:mrow><mml:msub><mml:mi>E</mml:mi><mml:mi>mag</mml:mi></mml:msub><mml:mo>∝</mml:mo><mml:msup><mml:mi>t</mml:mi><mml:msub><mml:mi>p</mml:mi><mml:mi>nl</mml:mi></mml:msub></mml:msup></mml:mrow></mml:math></inline-formula>, but this scaling has not been tested across flow regimes. Using a large ensemble of SSD simulations spanning subsonic to supersonic turbulence, we measure linear growth (<inline-formula><mml:math><mml:mrow><mml:msub><mml:mi>p</mml:mi><mml:mi>nl</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:math></inline-formula>) in subsonic flows and quadratic growth (<inline-formula><mml:math><mml:mrow><mml:msub><mml:mi>p</mml:mi><mml:mi>nl</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:math></inline-formula>) in supersonic flows. In all cases, the nonlinear dynamo converts a nearly constant fraction approximately equal to <inline-formula><mml:math><mml:mrow><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mn>100</mml:mn></mml:mrow></mml:math></inline-formula> of the turbulent kinetic energy flux into magnetic energy, and the nonlinear phase has a characteristic duration <inline-formula><mml:math><mml:mrow><mml:mi>∆</mml:mi><mml:mi>t</mml:mi><mml:mo>≈</mml:mo><mml:mn>20</mml:mn><mml:mspace></mml:mspace><mml:msub><mml:mi>t</mml:mi><mml:mn>0</mml:mn></mml:msub></mml:mrow></mml:math></inline-formula>, where <inline-formula><mml:math><mml:msub><mml:mi>t</mml:mi><mml:mn>0</mml:mn></mml:msub></mml:math></inline-formula> is the outer-scale turnover time. By isolating the onset of magnetic backreaction in SSDs, our statistical ensemble approach identifies a robust efficiency and duration for the nonlinear SSD that can be used to interpret more complex astrophysical and laboratory plasmas.",
-      "bibcode": "2026PhRvE.113d5208K",
-      "identifiers": [
-        "10.1103/8qjf-8gg4",
-        "2026PhRvE.113d5208K",
-        "10.48550/arXiv.2509.09949",
-        "2025arXiv250909949K",
-        "arXiv:2509.09949"
-      ],
-      "ads_url": "https://ui.adsabs.harvard.edu/abs/2026PhRvE.113d5208K/abstract",
-      "doi_url": "https://doi.org/10.1103/8qjf-8gg4",
-      "citation_count": 8,
-      "read_count": 0,
-      "is_refereed": true,
-      "arxiv_class": [
-        "physics.plasm-ph",
-        "physics.comp-ph"
       ]
     },
     {
@@ -162,11 +134,39 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1001...99S/abstract",
       "doi_url": "https://doi.org/10.3847/1538-4357/ae4edc",
       "citation_count": 9,
-      "read_count": 0,
+      "read_count": 255,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
         "astro-ph.HE"
+      ]
+    },
+    {
+      "title": "Universal growth of magnetic energy during the nonlinear phase of subsonic and supersonic small-scale dynamos",
+      "authors": "Kriel, Neco; Krumholz, Mark R.; Armstrong, Patrick J.; Beattie, James R.; Schober, Jennifer",
+      "authors_highlighted": "Kriel, Neco; Krumholz, Mark R.; Armstrong, Patrick J.; <strong>Beattie, James</strong> R.; Schober, Jennifer",
+      "authorship_position": "other",
+      "beattie_position": 4,
+      "journal": "Physical Review E",
+      "year": "2026",
+      "pubdate": "2026-04-00",
+      "abstract": "Small-scale dynamos (SSDs) amplify magnetic fields in turbulent plasmas. Theory predicts nonlinear magnetic energy growth <inline-formula><mml:math><mml:mrow><mml:msub><mml:mi>E</mml:mi><mml:mi>mag</mml:mi></mml:msub><mml:mo>∝</mml:mo><mml:msup><mml:mi>t</mml:mi><mml:msub><mml:mi>p</mml:mi><mml:mi>nl</mml:mi></mml:msub></mml:msup></mml:mrow></mml:math></inline-formula>, but this scaling has not been tested across flow regimes. Using a large ensemble of SSD simulations spanning subsonic to supersonic turbulence, we measure linear growth (<inline-formula><mml:math><mml:mrow><mml:msub><mml:mi>p</mml:mi><mml:mi>nl</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:math></inline-formula>) in subsonic flows and quadratic growth (<inline-formula><mml:math><mml:mrow><mml:msub><mml:mi>p</mml:mi><mml:mi>nl</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:math></inline-formula>) in supersonic flows. In all cases, the nonlinear dynamo converts a nearly constant fraction approximately equal to <inline-formula><mml:math><mml:mrow><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mn>100</mml:mn></mml:mrow></mml:math></inline-formula> of the turbulent kinetic energy flux into magnetic energy, and the nonlinear phase has a characteristic duration <inline-formula><mml:math><mml:mrow><mml:mi>∆</mml:mi><mml:mi>t</mml:mi><mml:mo>≈</mml:mo><mml:mn>20</mml:mn><mml:mspace></mml:mspace><mml:msub><mml:mi>t</mml:mi><mml:mn>0</mml:mn></mml:msub></mml:mrow></mml:math></inline-formula>, where <inline-formula><mml:math><mml:msub><mml:mi>t</mml:mi><mml:mn>0</mml:mn></mml:msub></mml:math></inline-formula> is the outer-scale turnover time. By isolating the onset of magnetic backreaction in SSDs, our statistical ensemble approach identifies a robust efficiency and duration for the nonlinear SSD that can be used to interpret more complex astrophysical and laboratory plasmas.",
+      "bibcode": "2026PhRvE.113d5208K",
+      "identifiers": [
+        "10.1103/8qjf-8gg4",
+        "2026PhRvE.113d5208K",
+        "10.48550/arXiv.2509.09949",
+        "2025arXiv250909949K",
+        "arXiv:2509.09949"
+      ],
+      "ads_url": "https://ui.adsabs.harvard.edu/abs/2026PhRvE.113d5208K/abstract",
+      "doi_url": "https://doi.org/10.1103/8qjf-8gg4",
+      "citation_count": 8,
+      "read_count": 226,
+      "is_refereed": true,
+      "arxiv_class": [
+        "physics.plasm-ph",
+        "physics.comp-ph"
       ]
     },
     {
@@ -190,7 +190,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2026ApJ...997...33C/abstract",
       "doi_url": "https://doi.org/10.3847/1538-4357/ae17b1",
       "citation_count": 8,
-      "read_count": 0,
+      "read_count": 329,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -218,7 +218,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2025ApJ...994..193B/abstract",
       "doi_url": "https://doi.org/10.3847/1538-4357/ae07cd",
       "citation_count": 22,
-      "read_count": 0,
+      "read_count": 369,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -247,7 +247,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.542.2669B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/staf1318",
       "citation_count": 18,
-      "read_count": 0,
+      "read_count": 298,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -276,7 +276,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2025PhRvD.112f3046G/abstract",
       "doi_url": "https://doi.org/10.1103/8xf2-x2nq",
       "citation_count": 17,
-      "read_count": 0,
+      "read_count": 312,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.HE"
@@ -304,7 +304,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2025NatAs...9.1195B/abstract",
       "doi_url": "https://doi.org/10.1038/s41550-025-02551-5",
       "citation_count": 40,
-      "read_count": 0,
+      "read_count": 387,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -334,7 +334,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2025ApJ...982L..45B/abstract",
       "doi_url": "https://doi.org/10.3847/2041-8213/adbe3b",
       "citation_count": 7,
-      "read_count": 0,
+      "read_count": 270,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.SR",
@@ -365,7 +365,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.537.2602K/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/staf188",
       "citation_count": 27,
-      "read_count": 0,
+      "read_count": 411,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -396,7 +396,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.3201B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stad1863",
       "citation_count": 21,
-      "read_count": 0,
+      "read_count": 214,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
@@ -424,7 +424,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2023MNRAS.519.1503S/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stac3207",
       "citation_count": 42,
-      "read_count": 0,
+      "read_count": 243,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -453,7 +453,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2022MNRAS.517.5003B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stac3005",
       "citation_count": 34,
-      "read_count": 228,
+      "read_count": 251,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -479,7 +479,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2022arXiv221109248B/abstract",
       "doi_url": "https://doi.org/10.48550/arXiv.2211.09248",
       "citation_count": 0,
-      "read_count": 0,
+      "read_count": 396,
       "is_refereed": false,
       "arxiv_class": [
         "eess.SP"
@@ -506,7 +506,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2022FrASS...9.0900B/abstract",
       "doi_url": "https://doi.org/10.3389/fspas.2022.900900",
       "citation_count": 21,
-      "read_count": 248,
+      "read_count": 251,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -534,7 +534,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2022A&A...666A.165S/abstract",
       "doi_url": "https://doi.org/10.1051/0004-6361/202039610",
       "citation_count": 63,
-      "read_count": 258,
+      "read_count": 264,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
@@ -562,7 +562,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2022MNRAS.515.5267B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stac2099",
       "citation_count": 24,
-      "read_count": 258,
+      "read_count": 276,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -592,7 +592,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2022MNRAS.513.2457K/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stac969",
       "citation_count": 43,
-      "read_count": 309,
+      "read_count": 310,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.SR",
@@ -623,7 +623,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2022ApJ...929...54S/abstract",
       "doi_url": "https://doi.org/10.3847/1538-4357/ac5b69",
       "citation_count": 7,
-      "read_count": 155,
+      "read_count": 152,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.SR"
@@ -673,7 +673,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.2180S/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stab3048",
       "citation_count": 32,
-      "read_count": 745,
+      "read_count": 749,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -701,7 +701,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2021A&A...656A.118S/abstract",
       "doi_url": "https://doi.org/10.1051/0004-6361/202142045",
       "citation_count": 63,
-      "read_count": 150,
+      "read_count": 173,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
@@ -729,7 +729,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2021MNRAS.504.4354B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stab1037",
       "citation_count": 31,
-      "read_count": 223,
+      "read_count": 245,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -759,7 +759,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2021NatAs...5..365F/abstract",
       "doi_url": "https://doi.org/10.1038/s41550-020-01282-z",
       "citation_count": 176,
-      "read_count": 242,
+      "read_count": 246,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -790,7 +790,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2020MNRAS.498.1593B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/staa2257",
       "citation_count": 42,
-      "read_count": 239,
+      "read_count": 240,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -820,7 +820,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2020MNRAS.492..668B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stz3377",
       "citation_count": 32,
-      "read_count": 279,
+      "read_count": 335,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
@@ -870,7 +870,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2019MNRAS.488.2493B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stz1853",
       "citation_count": 25,
-      "read_count": 143,
+      "read_count": 150,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA",
@@ -899,7 +899,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2019MNRAS.487.2070B/abstract",
       "doi_url": "https://doi.org/10.1093/mnras/stz1416",
       "citation_count": 21,
-      "read_count": 169,
+      "read_count": 161,
       "is_refereed": true,
       "arxiv_class": [
         "astro-ph.GA"
@@ -924,7 +924,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2019arXiv190203381B/abstract",
       "doi_url": "https://doi.org/10.48550/arXiv.1902.03381",
       "citation_count": 6,
-      "read_count": 426,
+      "read_count": 448,
       "is_refereed": false,
       "arxiv_class": [
         "physics.pop-ph",
@@ -996,7 +996,7 @@
       "ads_url": "https://ui.adsabs.harvard.edu/abs/2026JPlPh..92E..38H/abstract",
       "doi_url": "https://doi.org/10.1017/S0022377826101275",
       "citation_count": 1,
-      "read_count": 0,
+      "read_count": 320,
       "is_refereed": true,
       "arxiv_class": [
         "physics.flu-dyn",
